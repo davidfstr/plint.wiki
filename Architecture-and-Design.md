@@ -1,5 +1,3 @@
-# Plint Architecture & Design
-
 ## Constraints
 
 * The specific dialect of Python supported is Python 3.4.x.
