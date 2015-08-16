@@ -37,4 +37,4 @@ I am not actively seeking volunteers to help at this time, but you may still [co
 
 ## More Information
 
-* [Architecture and Design](https://github.com/davidfstr/plint/wiki/Architecture-and-Design)
+* See additional pages to the sidebar on the top-right.
