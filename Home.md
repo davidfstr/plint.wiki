@@ -30,6 +30,7 @@ This project is currently **pre-alpha** and under heavy development:
 
 * Vast amounts of Python syntax is not yet supported.
 * I have not tested the installation instructions in the README rigorously.
+* I have not provided any usage instructions yet.
 * No logo has been created yet.
 
 I am not actively seeking volunteers to help at this time, but you may still [contact me] if you are interested in helping out.
