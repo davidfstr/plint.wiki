@@ -1,5 +1,3 @@
-# Plint Vision and Overview
-
 ## Goal
 
 Plint is a type-checking linter for Python that:
@@ -36,3 +34,7 @@ This project is currently **pre-alpha** and under heavy development:
 I am not actively seeking volunteers to help at this time, but you may still [contact me] if you are interested in helping out.
 
 [contact me]: http://dafoster.net/contact/
+
+## More Information
+
+* [Architecture and Design](https://github.com/davidfstr/plint/wiki/Architecture-and-Design)
