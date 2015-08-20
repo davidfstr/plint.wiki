@@ -43,4 +43,4 @@ The project name "Plint" is derived from the architectural term "plinth", which 
 
 ## More Information
 
-See additional pages to the sidebar on the top-right.
+See additional pages in the sidebar on the top-right.
