@@ -39,7 +39,7 @@ I am not actively seeking volunteers to help at this time, but you may still [co
 
 ## About the Project Name
 
-The project name "Plint" is derived from the architectural term "plinth", which is used as foundational support for a statue or vase. Having code pass a linter successfully is a good initial test of its foundational strength. It also happens that "Plint" sounds like a <u>P</u>ython <u>lint</u>er.
+The project name "Plint" is derived from the architectural term "plinth", which is a foundational support for a statue or vase. Having code pass a linter successfully is a good initial test of its foundational strength. It also happens that "Plint" sounds like a <u>P</u>ython <u>lint</u>er.
 
 ## More Information
 
