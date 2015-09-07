@@ -33,7 +33,7 @@ All possible program paths starting from the main module will be simulated, gath
 
 Variables may contain different types of values at different points in the program.
 
-In summary, using academic terminology, this is an interprocedural flow-based type checker.
+In summary, this is an interprocedural flow-based type checker.
 
 Since only potentially reachable code is typed, provably unreachable code is not typed at all.
 
